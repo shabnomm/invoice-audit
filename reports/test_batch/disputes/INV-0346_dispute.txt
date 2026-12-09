@@ -1,0 +1,23 @@
+DRAFT - for review before sending
+
+To: Bluewater Transport, Billing Department
+From: Northlane Logistics, Accounts Payable
+Date: 09 December 2026
+Subject: Dispute of invoice BW1878334, shipment NL-295186
+
+Dear Billing Team,
+
+We have audited invoice BW1878334 under contract NL-CT-2026-02 and found the following differences:
+
+  - Fuel billed $286.31; diesel was $3.668/gal in the week of 25 May 2026, so the contract surcharge is 25.5% of $1,080.40 = $275.50. The billed amount matches 26.5% from the week of 04 May: an outdated fuel rate. Disputed: $10.81.
+
+Billed: $1,366.71
+Contract amount: $1,355.90
+Amount disputed: $10.81
+
+We will pay $1,355.90 now. Please issue a credit note for $10.81 or a corrected invoice.
+
+Kind regards,
+Accounts Payable, Northlane Logistics
+
+(Northlane Logistics is a fictional company. Illustrative document.)

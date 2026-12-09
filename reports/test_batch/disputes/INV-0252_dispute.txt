@@ -1,0 +1,23 @@
+DRAFT - for review before sending
+
+To: Keystone Valley Carriers, Billing Department
+From: Northlane Logistics, Accounts Payable
+Date: 09 December 2026
+Subject: Dispute of invoice KV15214-6, shipment NL-371192
+
+Dear Billing Team,
+
+We have audited invoice KV15214-6 under contract NL-CT-2026-04 and found the following differences:
+
+  - Liftgate delivery charged $75.00; not in the Keystone Valley Carriers contract. Disputed: $75.00.
+
+Billed: $461.33
+Contract amount: $386.33
+Amount disputed: $75.00
+
+We will pay $386.33 now. Please issue a credit note for $75.00 or a corrected invoice.
+
+Kind regards,
+Accounts Payable, Northlane Logistics
+
+(Northlane Logistics is a fictional company. Illustrative document.)

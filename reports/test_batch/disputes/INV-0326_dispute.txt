@@ -1,0 +1,23 @@
+DRAFT - for review before sending
+
+To: Keystone Valley Carriers, Billing Department
+From: Northlane Logistics, Accounts Payable
+Date: 09 December 2026
+Subject: Dispute of invoice KV79943-1, shipment NL-122066
+
+Dear Billing Team,
+
+We have audited invoice KV79943-1 under contract NL-CT-2026-04 and found the following differences:
+
+  - Fuel billed $280.95; diesel was $3.658/gal in the week of 18 May 2026, so the contract surcharge is 24.5% of $1,040.56 = $254.94. The billed amount matches 27.0% from the week of 20 Apr: an outdated fuel rate. Disputed: $26.01.
+
+Billed: $1,321.51
+Contract amount: $1,295.50
+Amount disputed: $26.01
+
+We will pay $1,295.50 now. Please issue a credit note for $26.01 or a corrected invoice.
+
+Kind regards,
+Accounts Payable, Northlane Logistics
+
+(Northlane Logistics is a fictional company. Illustrative document.)

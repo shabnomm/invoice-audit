@@ -1,0 +1,19 @@
+DRAFT - for review before sending
+
+To: Keystone Valley Carriers, Billing Department
+From: Northlane Logistics, Accounts Payable
+Date: 09 December 2026
+Subject: Dispute of invoice KV47543-1, shipment NL-122066
+
+Dear Billing Team,
+
+We are not able to pay invoice KV47543-1 ($1,321.51) for the following reason:
+
+  - Shipment NL-122066 was already billed by this carrier on INV-0326.pdf.
+
+Please cancel this invoice, or send proof of delivery for the shipment if you believe it is valid.
+
+Kind regards,
+Accounts Payable, Northlane Logistics
+
+(Northlane Logistics is a fictional company. Illustrative document.)

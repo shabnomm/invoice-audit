@@ -1,0 +1,23 @@
+DRAFT - for review before sending
+
+To: Harbor and Pine Freight, Billing Department
+From: Northlane Logistics, Accounts Payable
+Date: 09 December 2026
+Subject: Dispute of invoice INV-0335.pdf, shipment NL-360873
+
+Dear Billing Team,
+
+We have audited invoice INV-0335.pdf under contract NL-CT-2026-06 and found the following differences:
+
+  - Hazardous materials charged $75.00; not in the Harbor and Pine Freight contract. Disputed: $75.00.
+
+Billed: $535.99
+Contract amount: $460.99
+Amount disputed: $75.00
+
+We will pay $460.99 now. Please issue a credit note for $75.00 or a corrected invoice.
+
+Kind regards,
+Accounts Payable, Northlane Logistics
+
+(Northlane Logistics is a fictional company. Illustrative document.)

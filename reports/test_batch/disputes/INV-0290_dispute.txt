@@ -1,0 +1,19 @@
+DRAFT - for review before sending
+
+To: Harbor and Pine Freight, Billing Department
+From: Northlane Logistics, Accounts Payable
+Date: 09 December 2026
+Subject: Dispute of invoice INV-0290.pdf, shipment NL-674946
+
+Dear Billing Team,
+
+We are not able to pay invoice INV-0290.pdf ($374.44) for the following reason:
+
+  - Shipment NL-674946 was already billed by this carrier on INV-0256.pdf.
+
+Please cancel this invoice, or send proof of delivery for the shipment if you believe it is valid.
+
+Kind regards,
+Accounts Payable, Northlane Logistics
+
+(Northlane Logistics is a fictional company. Illustrative document.)

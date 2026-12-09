@@ -1,0 +1,23 @@
+DRAFT - for review before sending
+
+To: Summit Road Logistics, Billing Department
+From: Northlane Logistics, Accounts Payable
+Date: 09 December 2026
+Subject: Dispute of invoice SRL/2026/7535, shipment NL-814123
+
+Dear Billing Team,
+
+We have audited invoice SRL/2026/7535 under contract NL-CT-2026-05 and found the following differences:
+
+  - Fuel billed $70.07; diesel was $3.668/gal in the week of 25 May 2026, so the contract surcharge is 25.0% of $264.43 = $66.11. The billed amount matches 26.5% from the week of 27 Apr: an outdated fuel rate. Disputed: $3.96.
+
+Billed: $334.50
+Contract amount: $330.54
+Amount disputed: $3.96
+
+We will pay $330.54 now. Please issue a credit note for $3.96 or a corrected invoice.
+
+Kind regards,
+Accounts Payable, Northlane Logistics
+
+(Northlane Logistics is a fictional company. Illustrative document.)

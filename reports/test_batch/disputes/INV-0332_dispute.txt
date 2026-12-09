@@ -1,0 +1,23 @@
+DRAFT - for review before sending
+
+To: Summit Road Logistics, Billing Department
+From: Northlane Logistics, Accounts Payable
+Date: 09 December 2026
+Subject: Dispute of invoice SRL/2026/7141, shipment NL-215347
+
+Dear Billing Team,
+
+We have audited invoice SRL/2026/7141 under contract NL-CT-2026-05 and found the following differences:
+
+  - Limited access delivery charged $95.00; not requested on shipment NL-215347. Disputed: $95.00.
+
+Billed: $1,017.79
+Contract amount: $922.79
+Amount disputed: $95.00
+
+We will pay $922.79 now. Please issue a credit note for $95.00 or a corrected invoice.
+
+Kind regards,
+Accounts Payable, Northlane Logistics
+
+(Northlane Logistics is a fictional company. Illustrative document.)

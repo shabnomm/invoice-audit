@@ -1,0 +1,23 @@
+DRAFT - for review before sending
+
+To: Bluewater Transport, Billing Department
+From: Northlane Logistics, Accounts Payable
+Date: 09 December 2026
+Subject: Dispute of invoice BW1553711, shipment NL-671528
+
+Dear Billing Team,
+
+We have audited invoice BW1553711 under contract NL-CT-2026-02 and found the following differences:
+
+  - Inside delivery charged $110.00; not requested on shipment NL-671528. Disputed: $110.00.
+
+Billed: $498.14
+Contract amount: $388.14
+Amount disputed: $110.00
+
+We will pay $388.14 now. Please issue a credit note for $110.00 or a corrected invoice.
+
+Kind regards,
+Accounts Payable, Northlane Logistics
+
+(Northlane Logistics is a fictional company. Illustrative document.)

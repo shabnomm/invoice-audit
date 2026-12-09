@@ -1,0 +1,23 @@
+DRAFT - for review before sending
+
+To: Ridgeline Freight Lines, Billing Department
+From: Northlane Logistics, Accounts Payable
+Date: 09 December 2026
+Subject: Dispute of invoice RFL-400452, shipment NL-643282
+
+Dear Billing Team,
+
+We have audited invoice RFL-400452 under contract NL-CT-2026-01 and found the following differences:
+
+  - Liftgate delivery charged $130.00; contract price is $90.00. Disputed: $40.00.
+
+Billed: $666.51
+Contract amount: $626.51
+Amount disputed: $40.00
+
+We will pay $626.51 now. Please issue a credit note for $40.00 or a corrected invoice.
+
+Kind regards,
+Accounts Payable, Northlane Logistics
+
+(Northlane Logistics is a fictional company. Illustrative document.)

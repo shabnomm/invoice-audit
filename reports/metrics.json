@@ -1,0 +1,577 @@
+{
+  "data": {
+    "invoices": 400,
+    "dev": 250,
+    "test": 150,
+    "test_scanned": 27,
+    "test_unseen_layout": 21,
+    "planted_errors_test": {
+      "unapproved_accessorial": 13,
+      "wrong_weight_break": 9,
+      "duplicate": 9,
+      "nonexistent_shipment": 3,
+      "outdated_fuel": 12,
+      "math_error": 4
+    },
+    "test_invoices_with_errors": 46
+  },
+  "extraction_test": {
+    "all": {
+      "fields": {
+        "invoice_number": {
+          "n": 150,
+          "extracted": 129,
+          "correct": 122,
+          "precision": 0.9457,
+          "recall": 0.8133
+        },
+        "invoice_date": {
+          "n": 150,
+          "extracted": 147,
+          "correct": 146,
+          "precision": 0.9932,
+          "recall": 0.9733
+        },
+        "carrier_id": {
+          "n": 150,
+          "extracted": 150,
+          "correct": 150,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "shipment_id": {
+          "n": 150,
+          "extracted": 150,
+          "correct": 149,
+          "precision": 0.9933,
+          "recall": 0.9933
+        },
+        "ship_date": {
+          "n": 150,
+          "extracted": 127,
+          "correct": 127,
+          "precision": 1.0,
+          "recall": 0.8467
+        },
+        "origin": {
+          "n": 150,
+          "extracted": 148,
+          "correct": 148,
+          "precision": 1.0,
+          "recall": 0.9867
+        },
+        "destination": {
+          "n": 150,
+          "extracted": 149,
+          "correct": 149,
+          "precision": 1.0,
+          "recall": 0.9933
+        },
+        "weight_lb": {
+          "n": 150,
+          "extracted": 149,
+          "correct": 148,
+          "precision": 0.9933,
+          "recall": 0.9867
+        },
+        "linehaul": {
+          "n": 150,
+          "extracted": 150,
+          "correct": 150,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "fuel": {
+          "n": 150,
+          "extracted": 148,
+          "correct": 145,
+          "precision": 0.9797,
+          "recall": 0.9667
+        },
+        "accessorials": {
+          "n": 150,
+          "extracted": 150,
+          "correct": 147,
+          "precision": 0.98,
+          "recall": 0.98
+        },
+        "total": {
+          "n": 150,
+          "extracted": 150,
+          "correct": 149,
+          "precision": 0.9933,
+          "recall": 0.9933
+        }
+      },
+      "micro_precision": 0.9903,
+      "micro_recall": 0.9611,
+      "invoices": 150,
+      "all_fields_correct": 0.76
+    },
+    "known_layouts_clean": {
+      "fields": {
+        "invoice_number": {
+          "n": 106,
+          "extracted": 106,
+          "correct": 106,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "invoice_date": {
+          "n": 106,
+          "extracted": 106,
+          "correct": 106,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "carrier_id": {
+          "n": 106,
+          "extracted": 106,
+          "correct": 106,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "shipment_id": {
+          "n": 106,
+          "extracted": 106,
+          "correct": 106,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "ship_date": {
+          "n": 106,
+          "extracted": 106,
+          "correct": 106,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "origin": {
+          "n": 106,
+          "extracted": 106,
+          "correct": 106,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "destination": {
+          "n": 106,
+          "extracted": 106,
+          "correct": 106,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "weight_lb": {
+          "n": 106,
+          "extracted": 106,
+          "correct": 106,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "linehaul": {
+          "n": 106,
+          "extracted": 106,
+          "correct": 106,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "fuel": {
+          "n": 106,
+          "extracted": 106,
+          "correct": 106,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "accessorials": {
+          "n": 106,
+          "extracted": 106,
+          "correct": 106,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "total": {
+          "n": 106,
+          "extracted": 106,
+          "correct": 106,
+          "precision": 1.0,
+          "recall": 1.0
+        }
+      },
+      "micro_precision": 1.0,
+      "micro_recall": 1.0,
+      "invoices": 106,
+      "all_fields_correct": 1.0
+    },
+    "known_layouts_scanned": {
+      "fields": {
+        "invoice_number": {
+          "n": 23,
+          "extracted": 23,
+          "correct": 16,
+          "precision": 0.6957,
+          "recall": 0.6957
+        },
+        "invoice_date": {
+          "n": 23,
+          "extracted": 20,
+          "correct": 19,
+          "precision": 0.95,
+          "recall": 0.8261
+        },
+        "carrier_id": {
+          "n": 23,
+          "extracted": 23,
+          "correct": 23,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "shipment_id": {
+          "n": 23,
+          "extracted": 23,
+          "correct": 22,
+          "precision": 0.9565,
+          "recall": 0.9565
+        },
+        "ship_date": {
+          "n": 23,
+          "extracted": 21,
+          "correct": 21,
+          "precision": 1.0,
+          "recall": 0.913
+        },
+        "origin": {
+          "n": 23,
+          "extracted": 22,
+          "correct": 22,
+          "precision": 1.0,
+          "recall": 0.9565
+        },
+        "destination": {
+          "n": 23,
+          "extracted": 22,
+          "correct": 22,
+          "precision": 1.0,
+          "recall": 0.9565
+        },
+        "weight_lb": {
+          "n": 23,
+          "extracted": 22,
+          "correct": 22,
+          "precision": 1.0,
+          "recall": 0.9565
+        },
+        "linehaul": {
+          "n": 23,
+          "extracted": 23,
+          "correct": 23,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "fuel": {
+          "n": 23,
+          "extracted": 21,
+          "correct": 19,
+          "precision": 0.9048,
+          "recall": 0.8261
+        },
+        "accessorials": {
+          "n": 23,
+          "extracted": 23,
+          "correct": 22,
+          "precision": 0.9565,
+          "recall": 0.9565
+        },
+        "total": {
+          "n": 23,
+          "extracted": 23,
+          "correct": 22,
+          "precision": 0.9565,
+          "recall": 0.9565
+        }
+      },
+      "micro_precision": 0.9511,
+      "micro_recall": 0.9167,
+      "invoices": 23,
+      "all_fields_correct": 0.3478
+    },
+    "unseen_layout_F": {
+      "fields": {
+        "invoice_number": {
+          "n": 21,
+          "extracted": 0,
+          "correct": 0,
+          "precision": null,
+          "recall": 0.0
+        },
+        "invoice_date": {
+          "n": 21,
+          "extracted": 21,
+          "correct": 21,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "carrier_id": {
+          "n": 21,
+          "extracted": 21,
+          "correct": 21,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "shipment_id": {
+          "n": 21,
+          "extracted": 21,
+          "correct": 21,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "ship_date": {
+          "n": 21,
+          "extracted": 0,
+          "correct": 0,
+          "precision": null,
+          "recall": 0.0
+        },
+        "origin": {
+          "n": 21,
+          "extracted": 20,
+          "correct": 20,
+          "precision": 1.0,
+          "recall": 0.9524
+        },
+        "destination": {
+          "n": 21,
+          "extracted": 21,
+          "correct": 21,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "weight_lb": {
+          "n": 21,
+          "extracted": 21,
+          "correct": 20,
+          "precision": 0.9524,
+          "recall": 0.9524
+        },
+        "linehaul": {
+          "n": 21,
+          "extracted": 21,
+          "correct": 21,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "fuel": {
+          "n": 21,
+          "extracted": 21,
+          "correct": 20,
+          "precision": 0.9524,
+          "recall": 0.9524
+        },
+        "accessorials": {
+          "n": 21,
+          "extracted": 21,
+          "correct": 19,
+          "precision": 0.9048,
+          "recall": 0.9048
+        },
+        "total": {
+          "n": 21,
+          "extracted": 21,
+          "correct": 21,
+          "precision": 1.0,
+          "recall": 1.0
+        }
+      },
+      "micro_precision": 0.9809,
+      "micro_recall": 0.8135,
+      "invoices": 21,
+      "all_fields_correct": 0.0
+    }
+  },
+  "calibration": {
+    "fields_scored_test": 1660,
+    "ece_test": 0.0037,
+    "ece_test_before_isotonic": 0.0042,
+    "fields_scored_dev": 2760,
+    "conf_ge_0.9": {
+      "n": 1604,
+      "accuracy": 0.9981,
+      "mean_conf": 0.9986
+    },
+    "conf_0.5_to_0.9": {
+      "n": 46,
+      "accuracy": 0.8261,
+      "mean_conf": 0.7855
+    },
+    "field_accuracy_test": 0.9898
+  },
+  "audit_test_end_to_end": {
+    "wrong_weight_break": {
+      "planted": 9,
+      "flagged": 9,
+      "caught": 9,
+      "recall": 1.0,
+      "precision": 1.0
+    },
+    "outdated_fuel": {
+      "planted": 12,
+      "flagged": 16,
+      "caught": 12,
+      "recall": 1.0,
+      "precision": 0.75
+    },
+    "unapproved_accessorial": {
+      "planted": 13,
+      "flagged": 13,
+      "caught": 13,
+      "recall": 1.0,
+      "precision": 1.0
+    },
+    "math_error": {
+      "planted": 4,
+      "flagged": 12,
+      "caught": 4,
+      "recall": 1.0,
+      "precision": 0.3333
+    },
+    "duplicate": {
+      "planted": 9,
+      "flagged": 9,
+      "caught": 9,
+      "recall": 1.0,
+      "precision": 1.0
+    },
+    "nonexistent_shipment": {
+      "planted": 3,
+      "flagged": 4,
+      "caught": 3,
+      "recall": 1.0,
+      "precision": 0.75
+    },
+    "clean_invoices": {
+      "n": 104,
+      "with_any_finding": 7,
+      "false_alarm_rate": 0.0673
+    },
+    "dollars": {
+      "planted": 14996.65,
+      "identified_correctly": 14996.65,
+      "identified_total": 16377.93,
+      "share_identified": 1.0
+    }
+  },
+  "audit_test_perfect_extraction": {
+    "wrong_weight_break": {
+      "planted": 9,
+      "flagged": 9,
+      "caught": 9,
+      "recall": 1.0,
+      "precision": 1.0
+    },
+    "outdated_fuel": {
+      "planted": 12,
+      "flagged": 12,
+      "caught": 12,
+      "recall": 1.0,
+      "precision": 1.0
+    },
+    "unapproved_accessorial": {
+      "planted": 13,
+      "flagged": 13,
+      "caught": 13,
+      "recall": 1.0,
+      "precision": 1.0
+    },
+    "math_error": {
+      "planted": 4,
+      "flagged": 4,
+      "caught": 4,
+      "recall": 1.0,
+      "precision": 1.0
+    },
+    "duplicate": {
+      "planted": 9,
+      "flagged": 9,
+      "caught": 9,
+      "recall": 1.0,
+      "precision": 1.0
+    },
+    "nonexistent_shipment": {
+      "planted": 3,
+      "flagged": 3,
+      "caught": 3,
+      "recall": 1.0,
+      "precision": 1.0
+    },
+    "clean_invoices": {
+      "n": 104,
+      "with_any_finding": 0,
+      "false_alarm_rate": 0.0
+    },
+    "dollars": {
+      "planted": 14996.65,
+      "identified_correctly": 14996.65,
+      "identified_total": 14996.65,
+      "share_identified": 1.0
+    }
+  },
+  "routing": {
+    "threshold": 0.05,
+    "chosen_on": "dev",
+    "dispute_signoff_limit": "250.00",
+    "wrong_dispute_cost": 50.0,
+    "review_minutes": 6.0,
+    "loaded_rate": 30.0,
+    "test": {
+      "n": 150,
+      "reviewed": 25,
+      "disputed": 28,
+      "approved": 97,
+      "review_minutes": 150.0,
+      "planted": 14996.65,
+      "caught": 14996.65,
+      "missed": 0.0,
+      "wrongful_disputes": 0,
+      "review_cost": 75.0,
+      "total_cost": 75.0
+    },
+    "test_review_everything": {
+      "reviewed": 150,
+      "review_minutes": 900.0,
+      "missed": 0.0,
+      "review_cost": 450.0,
+      "total_cost": 450.0
+    },
+    "test_trust_every_extraction": {
+      "n": 150,
+      "reviewed": 25,
+      "disputed": 28,
+      "approved": 97,
+      "review_minutes": 150.0,
+      "planted": 14996.65,
+      "caught": 14996.65,
+      "missed": 0.0,
+      "wrongful_disputes": 0,
+      "review_cost": 75.0,
+      "total_cost": 75.0
+    },
+    "test_pay_as_billed": {
+      "missed": 14996.65,
+      "total_cost": 14996.65
+    }
+  },
+  "before_after_illustrative": {
+    "before": {
+      "minutes_per_invoice": 4.0,
+      "overcharge_missed_per_100": 9997.77,
+      "labour_cost_per_100": 200.0
+    },
+    "after": {
+      "minutes_per_invoice": 1.0,
+      "overcharge_missed_per_100": 0.0,
+      "overcharge_recovered_per_100": 9997.77,
+      "wrongful_disputes_per_100": 0.0,
+      "labour_cost_per_100": 50.0,
+      "compute_seconds_per_invoice": 0.019,
+      "llm_api_cost_per_invoice": 0.0
+    }
+  },
+  "runtime_seconds_total": 7.8
+}

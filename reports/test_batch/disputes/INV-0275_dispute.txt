@@ -1,0 +1,23 @@
+DRAFT - for review before sending
+
+To: Prairie Express LTL, Billing Department
+From: Northlane Logistics, Accounts Payable
+Date: 09 December 2026
+Subject: Dispute of invoice PX-26-00043, shipment NL-728561
+
+Dear Billing Team,
+
+We have audited invoice PX-26-00043 under contract NL-CT-2026-03 and found the following differences:
+
+  - Total $410.40 does not equal the sum of the charge lines $399.50. Disputed: $10.90.
+
+Billed: $410.40
+Contract amount: $399.50
+Amount disputed: $10.90
+
+We will pay $399.50 now. Please issue a credit note for $10.90 or a corrected invoice.
+
+Kind regards,
+Accounts Payable, Northlane Logistics
+
+(Northlane Logistics is a fictional company. Illustrative document.)

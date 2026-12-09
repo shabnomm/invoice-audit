@@ -1,0 +1,24 @@
+DRAFT - for review before sending
+
+To: Harbor and Pine Freight, Billing Department
+From: Northlane Logistics, Accounts Payable
+Date: 09 December 2026
+Subject: Dispute of invoice INV-0300.pdf, shipment NL-595260
+
+Dear Billing Team,
+
+We have audited invoice INV-0300.pdf under contract NL-CT-2026-06 and found the following differences:
+
+  - Linehaul billed $637.85; contract for 671 lb on IND-DAL on 14 May 2026 is $78.91/cwt at the 500 lb break = $529.49. The billed amount matches the under-500 lb (no break) rate. Disputed: $108.36.
+  - Fuel billed $175.41 is the correct 27.5% but applied to the overbilled linehaul; on the contract linehaul it is $145.61. Disputed: $29.80.
+
+Billed: $928.26
+Contract amount: $790.10
+Amount disputed: $138.16
+
+We will pay $790.10 now. Please issue a credit note for $138.16 or a corrected invoice.
+
+Kind regards,
+Accounts Payable, Northlane Logistics
+
+(Northlane Logistics is a fictional company. Illustrative document.)

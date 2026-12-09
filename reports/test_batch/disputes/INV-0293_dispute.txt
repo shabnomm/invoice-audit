@@ -1,0 +1,23 @@
+DRAFT - for review before sending
+
+To: Harbor and Pine Freight, Billing Department
+From: Northlane Logistics, Accounts Payable
+Date: 09 December 2026
+Subject: Dispute of invoice INV-0293.pdf, shipment NL-201350
+
+Dear Billing Team,
+
+We have audited invoice INV-0293.pdf under contract NL-CT-2026-06 and found the following differences:
+
+  - Fuel billed $552.30; diesel was $3.670/gal in the week of 11 May 2026, so the contract surcharge is 27.5% of $1,841.00 = $506.28. The billed amount matches 30.0% from the week of 20 Apr: an outdated fuel rate. Disputed: $46.02.
+
+Billed: $2,393.30
+Contract amount: $2,347.28
+Amount disputed: $46.02
+
+We will pay $2,347.28 now. Please issue a credit note for $46.02 or a corrected invoice.
+
+Kind regards,
+Accounts Payable, Northlane Logistics
+
+(Northlane Logistics is a fictional company. Illustrative document.)

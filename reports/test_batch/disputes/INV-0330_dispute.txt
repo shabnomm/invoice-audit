@@ -1,0 +1,24 @@
+DRAFT - for review before sending
+
+To: Prairie Express LTL, Billing Department
+From: Northlane Logistics, Accounts Payable
+Date: 09 December 2026
+Subject: Dispute of invoice PX-26-00049, shipment NL-230742
+
+Dear Billing Team,
+
+We have audited invoice PX-26-00049 under contract NL-CT-2026-03 and found the following differences:
+
+  - Fuel billed $166.83; diesel was $3.658/gal in the week of 18 May 2026, so the contract surcharge is 23.5% of $680.94 = $160.02. The billed amount matches 24.5% from the week of 04 May: an outdated fuel rate. Disputed: $6.81.
+  - Residential delivery charged $110.00; contract price is $100.00. Disputed: $10.00.
+
+Billed: $1,017.77
+Contract amount: $1,000.96
+Amount disputed: $16.81
+
+We will pay $1,000.96 now. Please issue a credit note for $16.81 or a corrected invoice.
+
+Kind regards,
+Accounts Payable, Northlane Logistics
+
+(Northlane Logistics is a fictional company. Illustrative document.)

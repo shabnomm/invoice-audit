@@ -1,0 +1,19 @@
+DRAFT - for review before sending
+
+To: Prairie Express LTL, Billing Department
+From: Northlane Logistics, Accounts Payable
+Date: 09 December 2026
+Subject: Dispute of invoice PX-26-00061, shipment NL-983015
+
+Dear Billing Team,
+
+We are not able to pay invoice PX-26-00061 ($1,174.13) for the following reason:
+
+  - Shipment NL-983015 was already billed by this carrier on INV-0253.pdf.
+
+Please cancel this invoice, or send proof of delivery for the shipment if you believe it is valid.
+
+Kind regards,
+Accounts Payable, Northlane Logistics
+
+(Northlane Logistics is a fictional company. Illustrative document.)

@@ -1,0 +1,23 @@
+DRAFT - for review before sending
+
+To: Keystone Valley Carriers, Billing Department
+From: Northlane Logistics, Accounts Payable
+Date: 09 December 2026
+Subject: Dispute of invoice KV74252-5, shipment NL-532720
+
+Dear Billing Team,
+
+We have audited invoice KV74252-5 under contract NL-CT-2026-04 and found the following differences:
+
+  - Total $775.28 does not equal the sum of the charge lines $684.83. Disputed: $90.45.
+
+Billed: $775.28
+Contract amount: $684.83
+Amount disputed: $90.45
+
+We will pay $684.83 now. Please issue a credit note for $90.45 or a corrected invoice.
+
+Kind regards,
+Accounts Payable, Northlane Logistics
+
+(Northlane Logistics is a fictional company. Illustrative document.)

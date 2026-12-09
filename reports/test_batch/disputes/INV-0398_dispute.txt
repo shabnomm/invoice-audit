@@ -1,0 +1,19 @@
+DRAFT - for review before sending
+
+To: Summit Road Logistics, Billing Department
+From: Northlane Logistics, Accounts Payable
+Date: 09 December 2026
+Subject: Dispute of invoice SRL/2026/2076, shipment NL-754582
+
+Dear Billing Team,
+
+We are not able to pay invoice SRL/2026/2076 ($402.53) for the following reason:
+
+  - Shipment NL-754582 was already billed by this carrier on INV-0375.pdf.
+
+Please cancel this invoice, or send proof of delivery for the shipment if you believe it is valid.
+
+Kind regards,
+Accounts Payable, Northlane Logistics
+
+(Northlane Logistics is a fictional company. Illustrative document.)

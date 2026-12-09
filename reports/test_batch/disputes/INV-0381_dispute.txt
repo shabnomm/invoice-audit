@@ -1,0 +1,24 @@
+DRAFT - for review before sending
+
+To: Summit Road Logistics, Billing Department
+From: Northlane Logistics, Accounts Payable
+Date: 09 December 2026
+Subject: Dispute of invoice SRL/2026/1641, shipment NL-718091
+
+Dear Billing Team,
+
+We have audited invoice SRL/2026/1641 under contract NL-CT-2026-05 and found the following differences:
+
+  - Linehaul billed $646.71; contract for 1,111 lb on CHI-KCY on 10 Jun 2026 is $49.80/cwt at the 1,000 lb break = $553.28. The billed amount matches the 500 lb break rate. Disputed: $93.43.
+  - Fuel billed $161.68 is the correct 25.0% but applied to the overbilled linehaul; on the contract linehaul it is $138.32. Disputed: $23.36.
+
+Billed: $808.39
+Contract amount: $691.60
+Amount disputed: $116.79
+
+We will pay $691.60 now. Please issue a credit note for $116.79 or a corrected invoice.
+
+Kind regards,
+Accounts Payable, Northlane Logistics
+
+(Northlane Logistics is a fictional company. Illustrative document.)

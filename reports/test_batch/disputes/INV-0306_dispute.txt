@@ -1,0 +1,23 @@
+DRAFT - for review before sending
+
+To: Keystone Valley Carriers, Billing Department
+From: Northlane Logistics, Accounts Payable
+Date: 09 December 2026
+Subject: Dispute of invoice KV66178-b, shipment NL-665105
+
+Dear Billing Team,
+
+We have audited invoice KV66178-b under contract NL-CT-2026-04 and found the following differences:
+
+  - Hazardous materials charged $125.00; not in the Keystone Valley Carriers contract. Disputed: $125.00.
+
+Billed: $299.09
+Contract amount: $174.09
+Amount disputed: $125.00
+
+We will pay $174.09 now. Please issue a credit note for $125.00 or a corrected invoice.
+
+Kind regards,
+Accounts Payable, Northlane Logistics
+
+(Northlane Logistics is a fictional company. Illustrative document.)

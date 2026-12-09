@@ -1,0 +1,19 @@
+DRAFT - for review before sending
+
+To: Ridgeline Freight Lines, Billing Department
+From: Northlane Logistics, Accounts Payable
+Date: 09 December 2026
+Subject: Dispute of invoice RFL-400495, shipment NL-981388
+
+Dear Billing Team,
+
+We are not able to pay invoice RFL-400495 ($2,306.03) for the following reason:
+
+  - Shipment NL-981388 is not in Northlane's shipment records.
+
+Please cancel this invoice, or send proof of delivery for the shipment if you believe it is valid.
+
+Kind regards,
+Accounts Payable, Northlane Logistics
+
+(Northlane Logistics is a fictional company. Illustrative document.)

@@ -1,0 +1,24 @@
+DRAFT - for review before sending
+
+To: Bluewater Transport, Billing Department
+From: Northlane Logistics, Accounts Payable
+Date: 09 December 2026
+Subject: Dispute of invoice BW5709107, shipment NL-487442
+
+Dear Billing Team,
+
+We have audited invoice BW5709107 under contract NL-CT-2026-02 and found the following differences:
+
+  - Linehaul billed $295.66; contract for 531 lb on IND-CLE on 21 Apr 2026 is $46.21/cwt at the 500 lb break = $245.38. The billed amount matches the under-500 lb (no break) rate. Disputed: $50.28.
+  - Fuel billed $82.78 is the correct 28.0% but applied to the overbilled linehaul; on the contract linehaul it is $68.71. Disputed: $14.07.
+
+Billed: $378.44
+Contract amount: $314.09
+Amount disputed: $64.35
+
+We will pay $314.09 now. Please issue a credit note for $64.35 or a corrected invoice.
+
+Kind regards,
+Accounts Payable, Northlane Logistics
+
+(Northlane Logistics is a fictional company. Illustrative document.)

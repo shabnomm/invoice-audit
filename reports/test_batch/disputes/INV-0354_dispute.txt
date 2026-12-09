@@ -1,0 +1,24 @@
+DRAFT - for review before sending
+
+To: Prairie Express LTL, Billing Department
+From: Northlane Logistics, Accounts Payable
+Date: 09 December 2026
+Subject: Dispute of invoice PX-26-00052, shipment NL-227149
+
+Dear Billing Team,
+
+We have audited invoice PX-26-00052 under contract NL-CT-2026-03 and found the following differences:
+
+  - Linehaul billed $368.22; contract for 677 lb on IND-CLE on 29 May 2026 is $45.15/cwt at the 500 lb break = $305.67. The billed amount matches the under-500 lb (no break) rate. Disputed: $62.55.
+  - Fuel billed $86.53 is the correct 23.5% but applied to the overbilled linehaul; on the contract linehaul it is $71.83. Disputed: $14.70.
+
+Billed: $474.75
+Contract amount: $397.50
+Amount disputed: $77.25
+
+We will pay $397.50 now. Please issue a credit note for $77.25 or a corrected invoice.
+
+Kind regards,
+Accounts Payable, Northlane Logistics
+
+(Northlane Logistics is a fictional company. Illustrative document.)

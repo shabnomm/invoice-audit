@@ -1,0 +1,23 @@
+DRAFT - for review before sending
+
+To: Ridgeline Freight Lines, Billing Department
+From: Northlane Logistics, Accounts Payable
+Date: 09 December 2026
+Subject: Dispute of invoice RFL-400371, shipment NL-554952
+
+Dear Billing Team,
+
+We have audited invoice RFL-400371 under contract NL-CT-2026-01 and found the following differences:
+
+  - Fuel billed $64.53; diesel was $3.824/gal in the week of 27 Apr 2026, so the contract surcharge is 25.0% of $248.18 = $62.05. The billed amount matches 26.0% from the week of 20 Apr: an outdated fuel rate. Disputed: $2.48.
+
+Billed: $387.71
+Contract amount: $385.23
+Amount disputed: $2.48
+
+We will pay $385.23 now. Please issue a credit note for $2.48 or a corrected invoice.
+
+Kind regards,
+Accounts Payable, Northlane Logistics
+
+(Northlane Logistics is a fictional company. Illustrative document.)
