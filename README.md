@@ -257,6 +257,7 @@ docs/              the six Documentation Standard parts, METHOD_CARD.md, archite
 | Method card | [docs/METHOD_CARD.md](docs/METHOD_CARD.md) |
 | Case study | [CASE_STUDY.md](CASE_STUDY.md) |
 | Findings report (test batch) | [reports/findings_report.md](reports/findings_report.md) |
+| Website card copy and screenshots | [docs/WEBSITE_CARD.md](docs/WEBSITE_CARD.md) |
 
 ## What is not here (yet)
 
